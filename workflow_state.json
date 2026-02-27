@@ -1,0 +1,55 @@
+{
+  "agents": {
+    "compliance_orchestrator": {
+      "agent_id": "69a152c371dab2e430558eeb",
+      "name": "Compliance Orchestrator",
+      "type": "manager",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "temperature": 0.2,
+      "top_p": 1,
+      "managed_agents": [
+        "69a15290a4f50dfe762b3f36",
+        "69a152a7a54c694f69149084",
+        "69a1529017c393ca33ea1159"
+      ]
+    },
+    "document_extractor": {
+      "agent_id": "69a15290a4f50dfe762b3f36",
+      "name": "Document Extractor Agent",
+      "type": "sub-agent",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "temperature": 0.1,
+      "top_p": 1
+    },
+    "regulatory_validator": {
+      "agent_id": "69a152a7a54c694f69149084",
+      "name": "Regulatory Validator Agent",
+      "type": "sub-agent",
+      "provider": "anthropic",
+      "model": "claude-sonnet-4-5",
+      "temperature": 0.2,
+      "top_p": 1
+    },
+    "compliance_drafter": {
+      "agent_id": "69a1529017c393ca33ea1159",
+      "name": "Compliance Drafter Agent",
+      "type": "sub-agent",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "temperature": 0.3,
+      "top_p": 0.95
+    },
+    "document_finalizer": {
+      "agent_id": "69a152d917c393ca33ea11f5",
+      "name": "Document Finalizer Agent",
+      "type": "independent",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "temperature": 0.1,
+      "top_p": 1,
+      "file_output": true
+    }
+  }
+}

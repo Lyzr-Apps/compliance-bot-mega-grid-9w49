@@ -1,0 +1,26 @@
+ComplianceDesk AI - UI Generation Complete
+==========================================
+Generated: app/page.tsx (1439 lines)
+
+Screens:
+1. Dashboard - Compliance type selector, file upload dropzone, recent filings, quick stats
+2. Review - Three-panel layout: extracted data (editable), validation flags, draft preview
+3. Finalized Documents - Table with filters, compliance checklist, download links
+4. Activity Log - Timeline view with search/filter
+
+Features:
+- Two AI agent integrations (Compliance Orchestrator + Document Finalizer)
+- File upload via uploadFiles() from @/lib/aiAgent
+- Agent calls via callAIAgent() from @/lib/aiAgent
+- Heritage Dark theme applied throughout
+- Sample data toggle
+- Full audit trail with activity logging
+- Editable extracted fields with edit tracking
+- Validation flag resolution workflow
+- Error boundary for crash protection
+- Collapsible sidebar navigation
+- Agent status display with active indicator
+
+Agent IDs:
+- Compliance Orchestrator: 69a152c371dab2e430558eeb
+- Document Finalizer: 69a152d917c393ca33ea11f5

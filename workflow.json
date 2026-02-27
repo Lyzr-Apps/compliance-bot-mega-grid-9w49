@@ -1,0 +1,54 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "User Documents & Compliance Type",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "compliance_orchestrator",
+      "type": "Agent",
+      "label": "Compliance Orchestrator",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "document_extractor",
+      "type": "Agent",
+      "label": "Document Extractor Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "regulatory_validator",
+      "type": "Agent",
+      "label": "Regulatory Validator Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "compliance_drafter",
+      "type": "Agent",
+      "label": "Compliance Drafter Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "document_finalizer",
+      "type": "Agent",
+      "label": "Document Finalizer Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Finalized Filing Document",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    { "source": "input_node", "target": "compliance_orchestrator" },
+    { "source": "compliance_orchestrator", "target": "document_extractor" },
+    { "source": "compliance_orchestrator", "target": "regulatory_validator" },
+    { "source": "compliance_orchestrator", "target": "compliance_drafter" },
+    { "source": "compliance_orchestrator", "target": "document_finalizer" },
+    { "source": "document_finalizer", "target": "output_node" }
+  ]
+}

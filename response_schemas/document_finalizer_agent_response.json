@@ -1,0 +1,114 @@
+{
+  "agent_name": "Document Finalizer Agent",
+  "agent_id": "69a152d917c393ca33ea11f5",
+  "description": "Takes the user-approved draft, applies final formatting, embeds audit trail metadata (timestamps, user edits, validation history), and generates the finalized filing-ready document",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "document_title": "string",
+    "form_type": "string",
+    "compliance_type": "string",
+    "assessment_period": "string",
+    "entity_name": "string",
+    "entity_id": "string",
+    "generation_date": "string",
+    "final_document_content": [
+      {
+        "section_number": "string",
+        "section_title": "string",
+        "content": "string"
+      }
+    ],
+    "calculations_summary": [
+      {
+        "label": "string",
+        "value": "string"
+      }
+    ],
+    "audit_trail": {
+      "extraction_timestamp": "string",
+      "validation_timestamp": "string",
+      "approval_timestamp": "string",
+      "user_edits": [
+        {
+          "field": "string",
+          "original_value": "string",
+          "edited_value": "string",
+          "edit_timestamp": "string"
+        }
+      ],
+      "validation_flags_resolved": [
+        {
+          "flag": "string",
+          "resolution": "string",
+          "resolved_at": "string"
+        }
+      ]
+    },
+    "compliance_checklist": [
+      {
+        "check_item": "string",
+        "status": "string"
+      }
+    ],
+    "status": "string"
+  },
+  "example_response": {
+    "document_title": "sample string",
+    "form_type": "sample string",
+    "compliance_type": "sample string",
+    "assessment_period": "sample string",
+    "entity_name": "sample string",
+    "entity_id": "sample string",
+    "generation_date": "sample string",
+    "final_document_content": [
+      {
+        "section_number": "sample string",
+        "section_title": "sample string",
+        "content": "sample string"
+      }
+    ],
+    "calculations_summary": [
+      {
+        "label": "sample string",
+        "value": "sample string"
+      }
+    ],
+    "audit_trail": {
+      "extraction_timestamp": "sample string",
+      "validation_timestamp": "sample string",
+      "approval_timestamp": "sample string",
+      "user_edits": [
+        {
+          "field": "sample string",
+          "original_value": "sample string",
+          "edited_value": "sample string",
+          "edit_timestamp": "sample string"
+        }
+      ],
+      "validation_flags_resolved": [
+        {
+          "flag": "sample string",
+          "resolution": "sample string",
+          "resolved_at": "sample string"
+        }
+      ]
+    },
+    "compliance_checklist": [
+      {
+        "check_item": "sample string",
+        "status": "sample string"
+      }
+    ],
+    "status": "sample string"
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/file.pdf"
+      }
+    ]
+  }
+}

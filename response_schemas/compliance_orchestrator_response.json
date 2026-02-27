@@ -1,0 +1,140 @@
+{
+  "agent_name": "Compliance Orchestrator",
+  "agent_id": "69a152c371dab2e430558eeb",
+  "description": "Coordinates document extraction, regulatory validation, and draft generation sub-agents; aggregates results into a unified review package",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "compliance_type": "string",
+    "processing_status": "string",
+    "extraction_summary": {
+      "total_fields_extracted": "number",
+      "document_types": [
+        "string"
+      ],
+      "extracted_fields": [
+        {
+          "category": "string",
+          "field_name": "string",
+          "field_value": "string",
+          "confidence": "string",
+          "source_document": "string"
+        }
+      ],
+      "missing_fields": [
+        "string"
+      ]
+    },
+    "validation_report": {
+      "overall_status": "string",
+      "total_errors": "number",
+      "total_warnings": "number",
+      "total_info": "number",
+      "flags": [
+        {
+          "severity": "string",
+          "field_reference": "string",
+          "description": "string",
+          "suggested_resolution": "string",
+          "rule_reference": "string"
+        }
+      ]
+    },
+    "draft_document": {
+      "document_title": "string",
+      "form_type": "string",
+      "assessment_period": "string",
+      "sections": [
+        {
+          "section_number": "string",
+          "section_title": "string",
+          "content": "string"
+        }
+      ],
+      "calculations": [
+        {
+          "label": "string",
+          "value": "string",
+          "formula": "string"
+        }
+      ],
+      "notes": "string"
+    },
+    "metadata": {
+      "processed_at": "string",
+      "total_documents": "number",
+      "processing_notes": "string"
+    }
+  },
+  "example_response": {
+    "compliance_type": "sample string",
+    "processing_status": "sample string",
+    "extraction_summary": {
+      "total_fields_extracted": 0,
+      "document_types": [
+        "sample string"
+      ],
+      "extracted_fields": [
+        {
+          "category": "sample string",
+          "field_name": "sample string",
+          "field_value": "sample string",
+          "confidence": "sample string",
+          "source_document": "sample string"
+        }
+      ],
+      "missing_fields": [
+        "sample string"
+      ]
+    },
+    "validation_report": {
+      "overall_status": "sample string",
+      "total_errors": 0,
+      "total_warnings": 0,
+      "total_info": 0,
+      "flags": [
+        {
+          "severity": "sample string",
+          "field_reference": "sample string",
+          "description": "sample string",
+          "suggested_resolution": "sample string",
+          "rule_reference": "sample string"
+        }
+      ]
+    },
+    "draft_document": {
+      "document_title": "sample string",
+      "form_type": "sample string",
+      "assessment_period": "sample string",
+      "sections": [
+        {
+          "section_number": "sample string",
+          "section_title": "sample string",
+          "content": "sample string"
+        }
+      ],
+      "calculations": [
+        {
+          "label": "sample string",
+          "value": "sample string",
+          "formula": "sample string"
+        }
+      ],
+      "notes": "sample string"
+    },
+    "metadata": {
+      "processed_at": "sample string",
+      "total_documents": 0,
+      "processing_notes": "sample string"
+    }
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/file.pdf"
+      }
+    ]
+  }
+}
